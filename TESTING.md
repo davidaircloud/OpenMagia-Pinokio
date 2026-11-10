@@ -59,3 +59,9 @@ Non-Apple-Silicon rows remain unchecked until they have been exercised on the st
 - This is source/lifecycle-script compatibility and an application startup check, not a new Pinokio GUI installation, model download, or cross-platform hardware certification.
 
 The Pinokio `app/` checkout independently passed all 289 Python tests and the JavaScript project-scope test using the existing managed FFmpeg executable. The launcher menu test was rerun with the real checkout present; it left that checkout intact.
+
+## Character composition compatibility — 2026-11-10
+
+The local Pinokio application checkout was fast-forwarded to OpenMagia `7deb423`. When FastVideo is selected, Compose Character uses native MiniMax H3 for its reference turnaround. Regular video generation keeps the selected backend. The launcher checks and 27 targeted application tests passed, including a regression test for the character sheet launch command. No fresh Pinokio GUI installation was tested.
+
+Public Install and Update still follow OpenMagia's upstream `main` and will receive the fix once it lands there. The launcher does not bundle a separate copy of the editor.
