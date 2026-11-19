@@ -21,7 +21,7 @@ Updates do not delete or reset `projects/`, `media/`, `uploads/`, `data/`, `mode
 
 The local compatibility checkout is validated against OpenMagia `89c1289`: shared Qwen Image model management, H3MLX support, completed-character queue recovery, the in-app New Project dialog, compact audio/video asset previews, preserved storyboard audio settings, and local AI continuity repair previews. The launcher keeps one application source in `app/`; it does not maintain a second copy of the editor implementation.
 
-Public **Install** and **Update** follow OpenMagia’s upstream `main`. Local commits must be published to that branch before existing public installs can receive them. This local compatibility review does not constitute a fresh Pinokio GUI installation or new cross-platform verification.
+This preview branch installs OpenMagia’s `feat/fastvideo-mlx` branch, including the shared model picker and MiniMax H3 Images on Apple Silicon. **Update** follows the branch of the existing app checkout. The public launcher on `main` follows OpenMagia’s public default branch.
 
 ## Compatibility
 
