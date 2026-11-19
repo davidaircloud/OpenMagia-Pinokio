@@ -23,6 +23,10 @@ The local compatibility checkout is validated against OpenMagia `89c1289`: share
 
 This preview branch installs OpenMagia’s `feat/fastvideo-mlx` branch, including the shared model picker and MiniMax H3 Images on Apple Silicon. **Update** follows the branch of the existing app checkout. The public launcher on `main` follows OpenMagia’s public default branch.
 
+See the [OpenMagia image model comparison](https://openmagia.com/image-comparison.html)
+for MiniMax H3 Images, Qwen Image and H3 video stills rendered with the same prompts.
+Use **Update** on the preview branch to pick up the H3 Images rendering fix.
+
 ## Compatibility
 
 | Capability | macOS Apple Silicon | macOS Intel | Linux | Windows |
