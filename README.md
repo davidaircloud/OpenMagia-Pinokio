@@ -80,3 +80,11 @@ See [TESTING.md](TESTING.md). A registry listing does not imply endorsement or v
 ## License
 
 The launcher scripts are available under the MIT License. OpenMagia and downloaded models retain their own licenses.
+
+## Editing automation update
+
+The preview launcher now validates Magia chat, the built-in MCP bridge, the shared Inspector tool schema, generation context and the analysis jobs during install/update. It follows OpenMagia’s `feat/fastvideo-mlx` branch; use the matching launcher branch for the newest editing build.
+
+New application features include three-way color wheels, LUT/HDR/Log input transforms, speed ramps, footage thumbnails, source-aware dissolves, reversible chat proposals, metadata-informed soundtrack drafts and reviewed song-lyric captions. Generation details remain with source media. The plugin button is hidden from the main player.
+
+MCP: open OpenMagia Settings → Magia & agents, copy the generated client configuration, and test the connection. The configuration uses the live Pinokio-assigned port; do not assume port 8730. Audio word alignment requires the optional speech runtime when a transcript is not already available.

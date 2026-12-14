@@ -1,6 +1,6 @@
 {
   "title": "OpenMagia",
-  "description": "Local-first AI video editor with optional native MiniMax H3 generation on Apple Silicon.",
+  "description": "Local AI video generation and editing automation with Magia chat and a built-in MCP server. Human-crafted design.",
   "icon": "icon.svg",
   "links": [
     {

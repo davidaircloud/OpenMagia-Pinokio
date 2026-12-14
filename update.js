@@ -24,7 +24,7 @@ module.exports = {
       params: {
         path: "app",
         message: [
-          "python -m compileall -q ace_music.py server.py nle.py h3_prompts.py openmagia_plugins.py yue_prompts.py yue_worker.py yue_generate.py model_readiness.py qwen_image.py h3_image.py continuity_repair.py scripts/patch_h3mlx_registry.py scripts/validate_h3mlx_registry.py",
+          "python -m compileall -q ace_music.py generation_context.py editor_service.py editor_routes.py editor_jobs.py magia_chat.py magia_connection.py inspector_tools.py agent_connections.py openmagia_mcp.py speed_map.py color_luts.py timeline_previews.py scripts/transcribe_media.py server.py nle.py h3_prompts.py openmagia_plugins.py yue_prompts.py yue_worker.py yue_generate.py model_readiness.py qwen_image.py h3_image.py continuity_repair.py scripts/patch_h3mlx_registry.py scripts/validate_h3mlx_registry.py",
           "python -m unittest discover -s tests"
         ]
       }

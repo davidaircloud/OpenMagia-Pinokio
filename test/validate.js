@@ -15,7 +15,7 @@ const metadata = JSON.parse(fs.readFileSync(path.join(root, "pinokio.json"), "ut
 assert.strictEqual(metadata.title, "OpenMagia")
 assert(fs.existsSync(path.join(root, metadata.icon)), "metadata icon must exist")
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"))
-assert.strictEqual(manifest.version, "0.3.4", "launcher release metadata must match the current OpenMagia compatibility update")
+assert.strictEqual(manifest.version, "0.3.5", "launcher release metadata must match the current OpenMagia compatibility update")
 
 const launcher = require(path.join(root, "pinokio.js"))
 assert.strictEqual(launcher.version, "8.0.0", "launcher must use Pinokio's current script schema")
@@ -45,6 +45,7 @@ assert(model.includes("I ACCEPT"), "model download must require explicit license
 assert(model.includes("--no-formatter"), "model action must use the resumable OpenMagia installer")
 assert(model.includes("args.acceptance === 'I ACCEPT'"), "model action must accept an explicit non-interactive license confirmation")
 
+for(const file of ['install.js','update.js']){const src=fs.readFileSync(path.join(root,file),'utf8');for(const module of ['generation_context.py','openmagia_mcp.py','magia_chat.py','inspector_tools.py','editor_routes.py'])assert(src.includes(module),file+' must validate '+module);}
 async function validateMenus() {
   // Exercise installation states without touching a user's real app checkout.
   const menuRoot = fs.mkdtempSync(path.join(os.tmpdir(), "openmagia-pinokio-menu-"))
