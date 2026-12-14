@@ -88,3 +88,17 @@ The preview launcher now validates Magia chat, the built-in MCP bridge, the shar
 New application features include three-way color wheels, LUT/HDR/Log input transforms, speed ramps, footage thumbnails, source-aware dissolves, reversible chat proposals, metadata-informed soundtrack drafts and reviewed song-lyric captions. Generation details remain with source media. The plugin button is hidden from the main player.
 
 MCP: open OpenMagia Settings → Magia & agents, copy the generated client configuration, and test the connection. The configuration uses the live Pinokio-assigned port; do not assume port 8730. Audio word alignment requires the optional speech runtime when a transcript is not already available.
+
+The current editing build includes separate storyboard/timeline Magia conversations, editable captions with installed macOS fonts, reusable Cast references, in-frame generation controls, project-shaped previews, and reviewed gap closing. MCP exposes typed image/video/music generation and arranging tools. Heavy generation jobs share a serial queue. See the application’s `docs/MAGIA_PRODUCTION.md` for usage and verification.
+
+## Storyboard and editing update — December 14, 2026
+
+OpenMagia is free and open source, with no subscription or pricing tiers. Model weights keep their own licenses and hardware requirements.
+
+- Develop a multimodal storyboard with story drafts, recurring Cast, character references, scene previews and explicit scene approval before local production. Character creation has navigable details/scene steps and a reference-generation next action.
+- The Magia panel presents editable proposals and a dedicated Magia edits sheet for resetting applied changes. Production summaries name missing references and use a purple confirmation action.
+- Captions and on-screen text stack as attached layers inside the video Inspector, with font, spacing, text/background/glow colors and inline styling. Linked text follows its parent’s transform, animation and effects.
+- Animate combines keyframes and transitions. Canvas selection and timeline selection stay connected; attached elements show their relationship on the timeline.
+- MCP exposes caption colors and ordered Media-to-timeline placement through named, reviewed proposal tools. The launcher follows the same `feat/fastvideo-mlx` application branch as the standalone download.
+
+Install and Update validate the caption grouping module as well as the existing runtime, then run the application regression suite.

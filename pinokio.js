@@ -9,7 +9,7 @@ module.exports = {
   version: "8.0.0",
   title: "OpenMagia",
   icon: "icon.svg",
-  description: "Local AI video generation and editing automation with Magia chat and MCP. Native generation is currently supported only on Apple Silicon Macs with at least 64 GB RAM.",
+  description: "Free, open-source AI storyboarding and video editing with Magia and MCP tools. Native generation is currently supported only on Apple Silicon Macs with at least 64 GB RAM.",
   menu: async (kernel, info) => {
     const installed = exists("app/server.py")
     const modelInstalled = exists("app/models/MiniMax-H3/FL2VA/transformer/config.json") && exists("app/models/MiniMax-H3/Ref2VA/transformer/config.json")

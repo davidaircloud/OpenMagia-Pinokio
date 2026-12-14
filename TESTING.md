@@ -65,3 +65,17 @@ The Pinokio `app/` checkout independently passed all 289 Python tests and the Ja
 The local Pinokio application checkout was fast-forwarded to OpenMagia `7deb423`. When FastVideo is selected, Compose Character uses native MiniMax H3 for its reference turnaround. Regular video generation keeps the selected backend. The launcher checks and 27 targeted application tests passed, including a regression test for the character sheet launch command. No fresh Pinokio GUI installation was tested.
 
 Public Install and Update still follow OpenMagia's upstream `main` and will receive the fix once it lands there. The launcher does not bundle a separate copy of the editor.
+
+## Integrated production checkpoint — December 13, 2026
+
+Application commit: `51113b534a9417a4ad7a07ecdf38acc1fca9ace7`. The 439-test application suite passes with one skip; JavaScript checks, storyboard/caption browser acceptance and stdio MCP generation/arranging checks passed. Generation workflow browser tests use deterministic FFmpeg media, not a fresh AI quality benchmark. Install/update compilation now includes the caption renderer bridge, production/Cast services and generation/arranging tools. Native styled captions require macOS and its command-line toolchain; no fonts are bundled. No fresh Pinokio GUI installation was performed for this checkpoint.
+
+## Subtitle and production follow-up
+
+Validated against desktop commit `cd38d19`: 442 Python tests (one skipped), storyboard browser workflow, and launcher validation passed. Speech readiness checks the installed runtime imports; empty transcription reports no detected words. Storyboard production reviews final look before generation and preserves planning images separately from video takes.
+
+## Storyboard, attached text and MCP release — December 14, 2026
+
+Launcher 0.3.6 compiles `caption_group.py` alongside the caption renderer bridge and shared editing/production tools. The standalone application passes 465 Python tests (one skip), the JavaScript effect/decoder checks and browser acceptance for storyboard summaries, attached styling, text layers, animation and selection. The real MCP bridge verifies color fields, caption styling, and ordered Media-to-timeline placement/apply/reset. `node test/validate.js` passes.
+
+Install/update retain the existing `feat/fastvideo-mlx` application branch and never bundle user projects or models. No fresh Pinokio GUI installation or cross-platform generation benchmark is claimed for this release.
