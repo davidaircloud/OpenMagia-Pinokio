@@ -4,6 +4,12 @@
 
 Pinokio launcher for [OpenMagia](https://github.com/davidaircloud/OpenMagia), a local-first AI video editor. The launcher repository contains only lifecycle scripts; it clones the application into `app/`, leaving the main OpenMagia repository independently maintained.
 
+## Preview
+
+![OpenMagia’s multimodal storyboard with scene drafts and visual previews](screenshots/storyboard.webp)
+
+[See the editor, Cast, Animate and Magia screenshots](https://github.com/davidaircloud/OpenMagia/tree/feat/fastvideo-mlx#see-openmagia).
+
 ## Install directly
 
 Paste this repository's public GitHub URL into Pinokio's **Download from URL** flow. Until clean-machine validation is complete, this launcher should be described as a release candidate rather than advertised as verified one-click support.
