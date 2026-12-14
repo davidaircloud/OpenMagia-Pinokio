@@ -8,7 +8,7 @@ Pinokio launcher for [OpenMagia](https://github.com/davidaircloud/OpenMagia), a 
 
 ![OpenMagia’s multimodal storyboard with scene drafts and visual previews](screenshots/storyboard.webp)
 
-[See the editor, Cast, Animate and Magia screenshots](https://github.com/davidaircloud/OpenMagia/tree/feat/fastvideo-mlx#see-openmagia).
+[See the editor, Cast, Animate and Magia screenshots](https://github.com/davidaircloud/OpenMagia#see-openmagia).
 
 ## Install directly
 
@@ -27,7 +27,7 @@ Updates do not delete or reset `projects/`, `media/`, `uploads/`, `data/`, `mode
 
 The local compatibility checkout is validated against OpenMagia `89c1289`: shared Qwen Image model management, H3MLX support, completed-character queue recovery, the in-app New Project dialog, compact audio/video asset previews, preserved storyboard audio settings, and local AI continuity repair previews. The launcher keeps one application source in `app/`; it does not maintain a second copy of the editor implementation.
 
-This preview branch installs OpenMagia’s `feat/fastvideo-mlx` branch, including the shared model picker and MiniMax H3 Images on Apple Silicon. **Update** follows the branch of the existing app checkout. The public launcher on `main` follows OpenMagia’s public default branch.
+The launcher installs OpenMagia’s `main` branch, including the shared model picker and MiniMax H3 Images on Apple Silicon. **Update** follows the branch of the existing app checkout.
 
 See the [OpenMagia image model comparison](https://openmagia.com/image-comparison.html)
 for MiniMax H3 Images, Qwen Image and H3 video stills rendered with the same prompts.
@@ -89,7 +89,7 @@ The launcher scripts are available under the MIT License. OpenMagia and download
 
 ## Editing automation update
 
-The preview launcher now validates Magia chat, the built-in MCP bridge, the shared Inspector tool schema, generation context and the analysis jobs during install/update. It follows OpenMagia’s `feat/fastvideo-mlx` branch; use the matching launcher branch for the newest editing build.
+The preview launcher now validates Magia chat, the built-in MCP bridge, the shared Inspector tool schema, generation context and the analysis jobs during install/update. It follows OpenMagia’s `main` branch.
 
 New application features include three-way color wheels, LUT/HDR/Log input transforms, speed ramps, footage thumbnails, source-aware dissolves, reversible chat proposals, metadata-informed soundtrack drafts and reviewed song-lyric captions. Generation details remain with source media. The plugin button is hidden from the main player.
 
@@ -105,6 +105,6 @@ OpenMagia is free and open source, with no subscription or pricing tiers. Model 
 - The Magia panel presents editable proposals and a dedicated Magia edits sheet for resetting applied changes. Production summaries name missing references and use a purple confirmation action.
 - Captions and on-screen text stack as attached layers inside the video Inspector, with font, spacing, text/background/glow colors and inline styling. Linked text follows its parent’s transform, animation and effects.
 - Animate combines keyframes and transitions. Canvas selection and timeline selection stay connected; attached elements show their relationship on the timeline.
-- MCP exposes caption colors and ordered Media-to-timeline placement through named, reviewed proposal tools. The launcher follows the same `feat/fastvideo-mlx` application branch as the standalone download.
+- MCP exposes caption colors and ordered Media-to-timeline placement through named, reviewed proposal tools. The launcher follows the same `main` application branch as the standalone download.
 
 Install and Update validate the caption grouping module as well as the existing runtime, then run the application regression suite.

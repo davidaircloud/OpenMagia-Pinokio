@@ -78,4 +78,4 @@ Validated against desktop commit `cd38d19`: 442 Python tests (one skipped), stor
 
 Launcher 0.3.6 compiles `caption_group.py` alongside the caption renderer bridge and shared editing/production tools. The standalone application passes 465 Python tests (one skip), the JavaScript effect/decoder checks and browser acceptance for storyboard summaries, attached styling, text layers, animation and selection. The real MCP bridge verifies color fields, caption styling, and ordered Media-to-timeline placement/apply/reset. `node test/validate.js` passes.
 
-Install/update retain the existing `feat/fastvideo-mlx` application branch and never bundle user projects or models. No fresh Pinokio GUI installation or cross-platform generation benchmark is claimed for this release.
+Install clones OpenMagia `main`; update retains the existing application branch and never bundle user projects or models. No fresh Pinokio GUI installation or cross-platform generation benchmark is claimed for this release.
